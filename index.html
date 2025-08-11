@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bistro Maxwell - Home</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <h1 class="logo">Bistro Maxwell</h1>
+            <nav class="nav">
+                <a href="index.html" class="nav-link active">Home</a>
+                <a href="group.html" class="nav-link">Group</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main">
+        <div class="container">
+            <div class="content-grid">
+                <!-- Left Side - Carousel Content -->
+                <div class="content-left">
+                    <div class="carousel-content">
+                        <h2 class="title" id="carousel-title">Contemporary Cuisine at a Seaside Resort Bistro</h2>
+                        <p class="description" id="carousel-description">
+                            Chef Maxwell, michelin star chef and personality. A loss a day will keep you focus. Get buy-in on your plate re-inventing the wheel, but reinvent the wheel, but powerpoint. Golden goose it's not hard guys.
+                        </p>
+                        <a href="#" class="reservation-btn">Make a reservation</a>
+                    </div>
+
+                    <!-- Carousel Controls -->
+                    <div class="carousel-controls">
+                        <button class="control-btn" id="prev-btn">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="15,18 9,12 15,6"></polyline>
+                            </svg>
+                        </button>
+
+                        <div class="dots-container">
+                            <button class="dot active" data-slide="0"></button>
+                            <button class="dot" data-slide="1"></button>
+                            <button class="dot" data-slide="2"></button>
+                        </div>
+
+                        <button class="control-btn" id="next-btn">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="9,18 15,12 9,6"></polyline>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Right Side - Image -->
+                <div class="content-right">
+                    <div class="image-container">
+                        <img id="carousel-image" src="https://images.unsplash.com/photo-1565299624946-b28f40a0ca4b?w=600&h=600&fit=crop" alt="Bistro Maxwell cuisine" class="main-image">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
